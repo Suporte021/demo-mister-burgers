@@ -1,0 +1,4 @@
+:root{--bg:#12100e;--bg2:#1b1814;--fg:#f6efe4;--accent:#d4af62;--accent-fg:#1a140c;--card:#211d18;--line:rgba(212,175,98,.22);--header-bg:rgba(18,16,14,.92);--header-fg:#f6efe4;--footer-bg:#0c0b09;--serif:"Playfair Display",serif;--sans:"Montserrat",sans-serif;--logo-font:"Playfair Display",serif;--ease:cubic-bezier(.22,1,.36,1);--pad:clamp(1.1rem,4vw,4.5rem);--sec:clamp(3.4rem,8vw,6.5rem);--radius:4px;--grain:.08;--hero-overlay:linear-gradient(180deg,rgba(10,8,6,.3),rgba(10,8,6,.84));--pattern:repeating-linear-gradient(135deg,rgba(212,175,98,.04) 0 1px,transparent 1px 14px)}
+.hero .bg{background-image:url('../img/hero.webp')}
+
+.hero .bg{background-position:center 72%}

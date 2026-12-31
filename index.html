@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mister Burger's Grill — Irecê</title>
+  <meta name="description" content="Hambúrgueres em Irecê. Veja fotos da casa, o endereço e fale pelo WhatsApp (74) 99931-4702.">
+  <meta name="theme-color" content="#12100e">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Mister Burger's Grill — Irecê">
+  <meta property="og:description" content="Hambúrgueres em Irecê. Veja fotos da casa, o endereço e fale pelo WhatsApp (74) 99931-4702.">
+  <meta property="og:image" content="img/og.jpg">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/theme.css">
+</head>
+<body>
+  <header id="bar">
+    <a class="logo" href="#inicio"><span class="mark" aria-hidden="true">MB</span><span>Mister Burger's<small>Grill · Irecê</small></span></a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><span></span><span></span></button>
+    <nav id="menu" aria-label="Principal">
+      <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#sobre">A casa</a></li>
+        <li><a href="#destaques">Cardápio</a></li>
+        <li><a href="#galeria">Galeria</a></li>
+        <li><a href="#contato">Contato</a></li>
+        <li><a class="btn solid js-pedido" href="https://wa.me/5574999314702?text=Ol%C3%A1!%20Quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Fazer pedido</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="inicio">
+      <div class="bg" data-par="0.18"></div>
+      <div class="hero-in">
+        <span class="eyebrow in" style="--d:0">Irecê · Bahia</span>
+        <h1 class="in" style="--d:1">Hambúrguer <em>na brasa</em>, do jeito da casa</h1>
+        <p class="in" style="--d:2">Veja fotos reais dos lanches e do salão, confira o endereço e chame no WhatsApp para pedir.</p>
+        <div class="actions in" style="--d:3">
+          <!-- PEDIDO ONLINE: quando o sistema de pedidos com painel administrativo estiver pronto, troque o href dos botões com a classe js-pedido pelo link desse sistema. Hoje eles abrem o contato real do estabelecimento. -->
+          <a class="btn solid js-pedido" href="https://wa.me/5574999314702?text=Ol%C3%A1!%20Quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Fazer pedido</a>
+          <a class="btn" href="#destaques">Ver cardápio</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap" id="beneficios">
+      <span class="eyebrow rv">Para quem vai pedir</span>
+      <h2 class="rv">Escolher, pedir e chegar sem rodeio</h2>
+      <div class="benefits">
+        <article class="rv" style="--i:0"><span class="num">01</span><h3>Pedir fácil</h3><p>O botão abre o WhatsApp (74) 99931-4702 com a mensagem de pedido pronta.</p></article>
+        <article class="rv" style="--i:1"><span class="num">02</span><h3>Ver o cardápio</h3><p>Fotos dos hambúrgueres da casa, para decidir antes de chamar.</p></article>
+        <article class="rv" style="--i:2"><span class="num">03</span><h3>Chegar</h3><p>Endereço na Avenida Primeiro de Janeiro, com atalho para o Google Maps.</p></article>
+      </div>
+    </section>
+
+    <section class="wrap alt" id="sobre">
+      <div class="about">
+        <div class="art rv"><div class="foto"><img src="img/sobre.webp" alt="Salão do Mister Burger's Grill, com mesas e plantas" loading="lazy" decoding="async"></div></div>
+        <div>
+          <span class="eyebrow rv">A casa</span>
+          <h2 class="rv">Burger grill em Irecê</h2>
+          <p class="rv">O Mister Burger's Grill atende em Irecê, na Avenida Primeiro de Janeiro. O contato público é o telefone (74) 99931-4702.</p>
+          <p class="rv">O site mostra fotos do próprio restaurante: lanches, ambiente e fachada. Os horários publicados em guias diferentes não batem, então o horário fica marcado para confirmar.</p>
+          <div class="pillars"><div class="rv"><h3>Hambúrguer</h3><p>Lanches fotografados na própria casa.</p></div><div class="rv"><h3>Salão</h3><p>Ambiente interno para quem prefere comer no local.</p></div><div class="rv"><h3>WhatsApp</h3><p>Pedido direto no número público da casa.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap" id="destaques">
+      <div class="head">
+        <div>
+          <span class="eyebrow rv">Destaques</span>
+          <h2 class="rv">Lanches da casa</h2>
+          <p class="lead rv">Fotos reais do Mister Burger's Grill. Sem preços, para o cardápio não ficar desatualizado.</p>
+        </div>
+        <div class="arrows" data-for="car-destaques">
+          <button type="button" aria-label="Anterior">‹</button>
+          <button type="button" aria-label="Próximo">›</button>
+        </div>
+      </div>
+      <div class="car" id="car-destaques">
+        <article class="card rv" style="--i:0"><div class="ph"><img src="img/destaque-1.webp" alt="Hambúrguer do Mister Burger's Grill" loading="lazy" decoding="async"></div><div class="t"><h3>Hambúrguer</h3><p>Foto real de um lanche da casa.</p></div></article>
+        <article class="card rv" style="--i:1"><div class="ph"><img src="img/destaque-2.webp" alt="Hambúrguer com fritas" loading="lazy" decoding="async"></div><div class="t"><h3>Hambúrguer com fritas</h3><p>Lanche servido com acompanhamento.</p></div></article>
+        <article class="card rv" style="--i:2"><div class="ph"><img src="img/destaque-3.webp" alt="Hambúrgueres na mesa" loading="lazy" decoding="async"></div><div class="t"><h3>Na mesa</h3><p>Hambúrgueres servidos no restaurante.</p></div></article>
+        <article class="card rv" style="--i:3"><div class="ph"><img src="img/destaque-4.webp" alt="Hambúrguer em close" loading="lazy" decoding="async"></div><div class="t"><h3>Grill</h3><p>Close de hambúrguer da casa.</p></div></article>
+        <article class="card rv" style="--i:0"><div class="ph"><img src="img/destaque-5.webp" alt="Hambúrguer com queijo e bacon" loading="lazy" decoding="async"></div><div class="t"><h3>Com queijo</h3><p>Hambúrguer com queijo, foto do estabelecimento.</p></div></article>
+      </div>
+    </section>
+
+    <section class="wrap alt" id="galeria">
+      <span class="eyebrow rv">Galeria</span>
+      <h2 class="rv">Por dentro e por fora</h2>
+      <p class="lead rv">Lanches, salão e a fachada em Irecê.</p>
+      <div class="gal-grid" style="margin-top:1.6rem">
+        <div class="wide rv" style="--i:0"><img src="img/galeria-1.webp" alt="Prato com hambúrguer" loading="lazy" decoding="async"></div>
+        <div class="rv" style="--i:1"><img src="img/galeria-2.webp" alt="Hambúrguer do Mister Burger's" loading="lazy" decoding="async"></div>
+        <div class="rv" style="--i:2"><img src="img/galeria-3.webp" alt="Refeições e bebidas na mesa" loading="lazy" decoding="async"></div>
+        <div class="rv" style="--i:3"><img src="img/galeria-4.webp" alt="Pratos servidos" loading="lazy" decoding="async"></div>
+        <div class="rv" style="--i:0"><img src="img/galeria-5.webp" alt="Hambúrguer com bacon" loading="lazy" decoding="async"></div>
+        <div class="wide rv" style="--i:1"><img src="img/galeria-6.webp" alt="Fachada do Mister Burger's Grill" loading="lazy" decoding="async"></div>
+      </div>
+      
+    </section>
+
+    <section class="wrap" id="pedido">
+      <div class="cta-band rv">
+        <div>
+          <span class="eyebrow">Pedido</span>
+          <h2>Bateu a fome?</h2>
+          <p>Chame no WhatsApp da casa. Este botão fica pronto para receber o link do pedido online quando ele existir.</p>
+        </div>
+        <a class="btn solid js-pedido" href="https://wa.me/5574999314702?text=Ol%C3%A1!%20Quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Fazer pedido</a>
+      </div>
+    </section>
+
+    <section class="wrap alt" id="contato">
+      <div class="info">
+        <div>
+          <span class="eyebrow rv">Contato</span>
+          <h2 class="rv">Como chegar e pedir</h2>
+          <ul class="info-list rv">
+          <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.4"/></svg></span><div><b>Endereço</b><span>Av. Primeiro de Janeiro, 61, Irecê — BA</span></div></li>
+          <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 19l1.2-3.2A7.5 7.5 0 1 1 8.5 18.2L5 19z"/></svg></span><div><b>WhatsApp</b><a href="https://wa.me/5574999314702" target="_blank" rel="noopener">(74) 99931-4702</a></div></li>
+          <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></span><div><b>Horário</b><span class="todo">Horário: a confirmar</span></div></li>
+          <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></span><div><b>Instagram</b><a href="https://www.instagram.com/mrburgersirece/" target="_blank" rel="noopener">@mrburgersirece</a></div></li>
+          </ul>
+          
+          <div class="actions rv">
+            <a class="btn solid js-pedido" href="https://wa.me/5574999314702?text=Ol%C3%A1!%20Quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Fazer pedido</a>
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Mister+Burger%27s+Grill%2C+Avenida+Primeiro+de+Janeiro%2C+61%2C+Irec%C3%AA%2C+BA" target="_blank" rel="noopener">Como chegar</a>
+          </div>
+        </div>
+        <a class="map rv" href="https://www.google.com/maps/search/?api=1&query=Mister+Burger%27s+Grill%2C+Avenida+Primeiro+de+Janeiro%2C+61%2C+Irec%C3%AA%2C+BA" target="_blank" rel="noopener" aria-label="Abrir localização no Google Maps">
+          <span class="ph"><img src="img/local.webp" alt="Bebidas servidas no Mister Burger's Grill" loading="lazy" decoding="async"></span>
+          <h3>Av. Primeiro de Janeiro, 61</h3>
+          <p>Irecê, Bahia</p>
+          <span class="btn">Abrir no mapa</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="f-grid">
+      <div>
+        <a class="logo" href="#inicio"><span class="mark" aria-hidden="true">MB</span><span>Mister Burger's<small>Grill · Irecê</small></span></a>
+        <p style="margin-top:.8rem">Hambúrgueres em Irecê. Pedidos pelo WhatsApp (74) 99931-4702.</p>
+      </div>
+      <div>
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#sobre">A casa</a></li>
+          <li><a href="#destaques">Cardápio</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <ul>
+          <li><a href="https://wa.me/5574999314702" target="_blank" rel="noopener">WhatsApp (74) 99931-4702</a></li>
+          <li><a href="https://www.instagram.com/mrburgersirece/" target="_blank" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bot">
+      <span>© <span id="ano">2026</span> Mister Burger's</span>
+      <span class="demo-note">Site demonstrativo criado por Kauan Melo</span>
+    </div>
+  </footer>
+
+  <a class="flutuante" href="https://wa.me/5574999314702?text=Ol%C3%A1!%20Quero%20fazer%20um%20pedido." target="_blank" rel="noopener" aria-label="Pedir pelo WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.9L2 22l5.25-1.38A9.9 9.9 0 1 0 12.04 2zm0 18.1a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 1 1 6.97 3.86zm4.5-6.14c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.79.96-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.42h-.48c-.17 0-.43.06-.66.31-.23.25-.86.84-.86 2.05s.88 2.38 1 2.54c.12.17 1.73 2.64 4.2 3.7 1.56.67 2.17.73 2.95.61.48-.07 1.46-.6 1.67-1.17.2-.58.2-1.07.14-1.17-.06-.11-.22-.17-.47-.29z"/></svg>
+    <span>Pedir</span>
+  </a>
+  <script src="js/main.js"></script>
+</body>
+</html>
